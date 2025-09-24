@@ -1,0 +1,1988 @@
+{
+  "links": {
+    "self": "/works/OL46125W/editions.json",
+    "work": "/works/OL46125W",
+    "next": "/works/OL46125W/editions.json?offset=50"
+  },
+  "size": 97,
+  "entries": [
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["f"],
+      "publish_date": "1951",
+      "key": "/books/OL53682430M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "classifications": {},
+      "latest_revision": 2,
+      "revision": 2,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2024-09-06T05:04:26.045141"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-09-06T05:05:59.932379"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["f"],
+      "publish_date": "1951",
+      "key": "/books/OL53682034M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/spa"
+        }
+      ],
+      "translated_from": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "latest_revision": 2,
+      "revision": 2,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2024-09-06T04:52:57.094064"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-09-06T04:54:27.477497"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["HARPER COLLINS"],
+      "publish_date": "2016",
+      "key": "/books/OL51998636M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "classifications": {},
+      "covers": [14637494],
+      "number_of_pages": 240,
+      "isbn_13": ["9780008117498"],
+      "edition_name": "1st edition (22 Sept. 2016)",
+      "series": ["The Foundation Trilogy"],
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "latest_revision": 5,
+      "revision": 5,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2024-06-19T13:59:49.210399"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-06-19T14:05:26.943224"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["Avon Books"],
+      "publish_date": "1972",
+      "key": "/books/OL51566464M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "covers": [14612980],
+      "ocaid": "isaacasimovfound0000unse_p0o7",
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "oclc_numbers": ["1007004"],
+      "source_records": ["ia:isaacasimovfound0000unse_p0o7"],
+      "number_of_pages": 200,
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2024-04-13T07:49:57.099500"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-05-04T08:25:40.405927"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["Panther"],
+      "publish_date": "1962",
+      "key": "/books/OL51565403M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "ocaid": "foundationisaaca0000unse",
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "covers": [14612610],
+      "oclc_numbers": ["12469203"],
+      "source_records": ["ia:foundationisaaca0000unse"],
+      "number_of_pages": 189,
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2024-04-12T17:15:53.629629"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-05-02T00:39:07.481215"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["Avon Books"],
+      "publish_date": "1969",
+      "key": "/books/OL51565392M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "covers": [14612602],
+      "ocaid": "isaacasimovfound0000unse_l4c7",
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "oclc_numbers": ["1007004"],
+      "source_records": ["ia:isaacasimovfound0000unse_l4c7"],
+      "number_of_pages": 200,
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2024-04-12T16:56:03.374051"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-05-04T08:25:37.534739"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "isbn_10": ["0380231689"],
+      "isbn_13": ["9780380231683"],
+      "local_id": ["urn:bwbsku:P8-ADE-846"],
+      "publish_date": "1972",
+      "publishers": ["AVON"],
+      "source_records": [
+        "promise:bwb_daily_pallets_2024-01-catchup:P8-ADE-846"
+      ],
+      "title": "Foundation",
+      "full_title": "Foundation",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL50996264M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2024-02-07T02:15:05.017899"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-03-30T17:42:46.373575"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Der Tausendjahresplan",
+      "publishers": ["Wilhelm Heyne Verlag"],
+      "publish_date": "1966",
+      "key": "/books/OL50523853M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "covers": [14560389],
+      "identifiers": {},
+      "classifications": {},
+      "copyright_date": "1951",
+      "edition_name": "1. Auflage",
+      "languages": [
+        {
+          "key": "/languages/ger"
+        }
+      ],
+      "translation_of": "Foundation",
+      "translated_from": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "physical_format": "Taschenbuch",
+      "number_of_pages": 174,
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-12-28T09:49:43.281559"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-02-17T15:38:55.641134"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Fundación",
+      "publishers": ["Plaza & Janes"],
+      "publish_date": "Septiembre 1986",
+      "key": "/books/OL50522332M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "covers": [14560069],
+      "classifications": {},
+      "publish_places": ["Barcelona, Spain"],
+      "copyright_date": "1951",
+      "series": ["Colección Gran Reno"],
+      "contributors": [
+        {
+          "role": "Illustrator",
+          "name": "Fernando Fernandez"
+        },
+        {
+          "role": "Translator",
+          "name": "Pilar Giralt"
+        }
+      ],
+      "languages": [
+        {
+          "key": "/languages/spa"
+        }
+      ],
+      "translation_of": "Foundation",
+      "translated_from": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "physical_format": "Paperback",
+      "number_of_pages": 254,
+      "isbn_10": ["8401929210"],
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-12-27T11:06:41.332994"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-12-27T11:24:43.280699"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "identifiers": {
+        "amazon": ["B0027ISZIM"],
+        "better_world_books": ["BWB22108459"]
+      },
+      "local_id": ["urn:bwbsku:W8-BUC-367"],
+      "publish_date": "1966-01-01",
+      "publishers": ["Avon"],
+      "source_records": ["promise:bwb_daily_pallets_2023-08-29:W8-BUC-367"],
+      "title": "Foundation",
+      "full_title": "Foundation",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL49354517M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-08-31T01:04:25.776922"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-09-01T14:40:37.834830"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "identifiers": {
+        "amazon": ["B07M6NR1G1"],
+        "better_world_books": ["BWB45815539"]
+      },
+      "local_id": ["urn:bwbsku:W8-AFP-658"],
+      "publish_date": "1951-01-01",
+      "publishers": ["Doubleday Bantam"],
+      "source_records": ["promise:bwb_daily_pallets_2022-12-15"],
+      "title": "Foundation",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL44789210M",
+      "classifications": {},
+      "series": ["Isaac Asimov Collection"],
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "physical_format": "Simulated Leather",
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2022-12-22T09:05:20.581000"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-02-17T15:41:00.560410"
+      }
+    },
+    {
+      "notes": "Source title: Foundation (Korean Edition)",
+      "title": "Foundation",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        },
+        {
+          "key": "/authors/OL12632633A"
+        }
+      ],
+      "publish_date": "2013",
+      "type": {
+        "key": "/type/edition"
+      },
+      "physical_format": "paperback",
+      "publishers": ["Golden Branch"],
+      "source_records": ["amazon:8960177563"],
+      "full_title": "Foundation",
+      "covers": [14613102],
+      "key": "/books/OL47316299M",
+      "number_of_pages": 320,
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "identifiers": {},
+      "ocaid": "foundation0000issa",
+      "isbn_10": ["8960177563"],
+      "isbn_13": ["9788960177567"],
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/kor"
+        }
+      ],
+      "latest_revision": 7,
+      "revision": 7,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-04-03T09:21:15.181037"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-04-13T17:00:40.495293"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "title": "Xfoundation",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "publish_date": "Nov 15, 2010",
+      "source_records": [
+        "amazon:000789337X",
+        "promise:bwb_daily_pallets_2024-01-catchup:W3-AHD-613"
+      ],
+      "publishers": ["Harper Collins Promotion"],
+      "isbn_10": ["000789337X"],
+      "isbn_13": ["9780007893379"],
+      "physical_format": "unknown binding",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL47315951M",
+      "local_id": ["urn:bwbsku:W3-AHD-613"],
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-04-02T22:27:45.124072"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-02-07T02:58:01.485132"
+      }
+    },
+    {
+      "publishers": ["Collins"],
+      "identifiers": {
+        "librarything": ["3116747"],
+        "goodreads": ["294477"]
+      },
+      "weight": "4.6 ounces",
+      "series": ["The Foundation Series"],
+      "covers": [382124],
+      "physical_format": "Paperback",
+      "key": "/books/OL7882617M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "subjects": ["Science Fiction"],
+      "edition_name": "New Impression edition",
+      "classifications": {},
+      "title": "Foundation",
+      "number_of_pages": 240,
+      "isbn_13": ["9780586010808"],
+      "isbn_10": ["0586010807"],
+      "publish_date": "March 28, 1994",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "physical_dimensions": "7 x 4.4 x 0.9 inches",
+      "local_id": ["urn:bwbsku:KS-764-364"],
+      "source_records": ["promise:bwb_daily_pallets_2023-08-28:KS-764-364"],
+      "latest_revision": 16,
+      "revision": 16,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2008-04-29T15:03:11.581851"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-08-30T01:01:04.515753"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["Avon"],
+      "publish_date": "1969-10",
+      "key": "/books/OL47314655M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "covers": [13790872],
+      "ocaid": "foundation0000isaa_h6e8",
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "source_records": ["ia:foundation0000isaa_h6e8"],
+      "number_of_pages": 200,
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-04-01T15:40:22.775286"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-05-02T00:36:34.884792"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["Avon"],
+      "publish_date": "1972-02",
+      "key": "/books/OL47079545M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "covers": [13440814],
+      "ocaid": "foundation0000isaa_z6t9",
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "oclc_numbers": ["1007004"],
+      "source_records": ["ia:foundation0000isaa_z6t9"],
+      "number_of_pages": 200,
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-03-12T17:15:00.269928"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-05-02T00:36:56.597439"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["Avon"],
+      "publish_date": "1966-10",
+      "key": "/books/OL47079544M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "covers": [13440810],
+      "ocaid": "foundation0000isaa_z3i5",
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "oclc_numbers": ["1007004"],
+      "source_records": ["ia:foundation0000isaa_z3i5"],
+      "number_of_pages": 200,
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-03-12T17:10:49.965487"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-05-02T00:36:45.883473"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["Avon"],
+      "publish_date": "1966-10",
+      "key": "/books/OL47079543M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "ocaid": "foundation00asim",
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "covers": [13440809],
+      "local_id": ["urn:bwbsku:W8-ADR-535"],
+      "source_records": [
+        "promise:bwb_daily_pallets_2023-09-13:W8-ADR-535",
+        "ia:foundation00asim"
+      ],
+      "oclc_numbers": ["1007004"],
+      "number_of_pages": 200,
+      "latest_revision": 5,
+      "revision": 5,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-03-12T17:09:49.704506"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-05-02T00:37:24.256362"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["Avon Books"],
+      "publish_date": "1967-03",
+      "key": "/books/OL47079539M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "covers": [13440806],
+      "ocaid": "foundation0000isaa",
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "source_records": ["ia:foundation0000isaa"],
+      "number_of_pages": 202,
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2023-03-12T16:44:33.528364"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-05-02T00:36:24.231549"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "isbn_10": ["0586039864"],
+      "isbn_13": ["9780586039861"],
+      "local_id": ["urn:bwbsku:KP-430-806"],
+      "publish_date": "1979-01-01",
+      "publishers": ["Panther"],
+      "source_records": ["promise:bwb_daily_pallets_2022-03-17"],
+      "title": "Foundation",
+      "full_title": "Foundation",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL43081129M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2022-12-07T07:58:52.265007"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-03-12T16:41:20.980151"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "isbn_10": ["0380380757"],
+      "isbn_13": ["9780380295791"],
+      "local_id": ["urn:bwbsku:O7-AEY-043"],
+      "publish_date": "1972-01-01",
+      "publishers": ["avon"],
+      "source_records": ["promise:bwb_daily_pallets_2021-03-10"],
+      "title": "Foundation",
+      "full_title": "Foundation",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL43417141M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2022-12-08T18:46:34.691309"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-03-12T16:38:03.236570"
+      }
+    },
+    {
+      "publishers": [" Avon Books"],
+      "title": "Foundation",
+      "identifiers": {},
+      "covers": [7887525],
+      "isbn_13": ["0380009145"],
+      "publish_date": "1992",
+      "key": "/books/OL26205482M",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "latest_revision": 6,
+      "revision": 6,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2016-12-06T13:17:47.688655"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-04-13T17:02:16.743311"
+      }
+    },
+    {
+      "title": "Foundation",
+      "publish_date": "2008",
+      "publishers": ["Penguin Random House"],
+      "type": {
+        "key": "/type/edition"
+      },
+      "covers": [12836959],
+      "isbn_13": ["9780553382570"],
+      "author": ["Asimov, Isaac, 1920-1992."],
+      "lexile": "830",
+      "source_records": ["midcolumbia:1419147"],
+      "key": "/books/OL39202883M",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2022-07-24T01:03:24.871125"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2025-03-11T00:48:00.011793"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Fundación",
+      "publishers": ["Plaza & Janés"],
+      "publish_date": "2000",
+      "key": "/books/OL31807585M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "covers": [10528471],
+      "identifiers": {},
+      "classifications": {},
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2020-12-21T13:26:55.764186"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-05-28T20:22:55.542789"
+      }
+    },
+    {
+      "publishers": ["Bruguera"],
+      "title": "Foundacion",
+      "identifiers": {},
+      "covers": [7887526],
+      "publish_date": "1985",
+      "key": "/books/OL26205484M",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "classifications": {},
+      "edition_name": "13. ed.",
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "isbn_13": ["840204719X"],
+      "latest_revision": 5,
+      "revision": 5,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2016-12-06T13:21:00.426769"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-02-17T15:44:35.727920"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "title": "Foundation",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "publish_date": "Jun 26, 2008",
+      "source_records": ["amazon:1439507139"],
+      "isbn_10": ["1439507139"],
+      "isbn_13": ["9781439507131"],
+      "physical_format": "library binding",
+      "full_title": "Foundation",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL37760781M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2022-03-16T07:36:29.475937"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-03-17T20:50:35.747098"
+      }
+    },
+    {
+      "publishers": ["Izd-vo Feniks"],
+      "pagination": "255 p. ;",
+      "title": "Основание",
+      "number_of_pages": 255,
+      "genres": ["Translations into Russian."],
+      "languages": [
+        {
+          "key": "/languages/rus"
+        }
+      ],
+      "subjects": ["Fantasy fiction, American -- Translations into Russian."],
+      "publish_date": "1988",
+      "publish_country": "ilu",
+      "key": "/books/OL22926722M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "by_statement": "Aĭzek Azimov.",
+      "publish_places": ["Chikago"],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "oclc_numbers": ["20740345"],
+      "classifications": {},
+      "lc_classifications": ["PS3551.S5 F5917 1988x"],
+      "source_records": [
+        "marc:marc_columbia/Columbia-extract-20221130-003.mrc:47355575:818"
+      ],
+      "latest_revision": 6,
+      "revision": 6,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2009-02-12T11:28:09.090251"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-07-18T05:07:18.911970"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "isbn_13": ["9781299089570"],
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "publish_date": "2004",
+      "publishers": ["Random House Publishing Group"],
+      "source_records": ["bwb:9781299089570"],
+      "title": "Foundation",
+      "full_title": "Foundation",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL36205293M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2021-12-29T07:33:02.886967"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-02-25T20:13:57.341159"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "title": "Foundation",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "source_records": ["amazon:0007933584"],
+      "publishers": ["Harper. 1 Paperback(s)"],
+      "physical_format": "paperback",
+      "full_title": "Foundation",
+      "covers": [12595416],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL37015536M",
+      "identifiers": {},
+      "classifications": {},
+      "copyright_date": "1951",
+      "publish_date": "1953",
+      "publish_places": ["Hammersmith, London"],
+      "number_of_pages": 234,
+      "isbn_10": ["0007933584"],
+      "isbn_13": ["9780007933587"],
+      "latest_revision": 5,
+      "revision": 5,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2022-01-30T03:57:33.612811"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-02-23T20:32:14.636207"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "title": "Foundation",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "publish_date": "1995",
+      "source_records": ["amazon:0007270429"],
+      "publishers": ["HarperCollins Publishers India"],
+      "physical_format": "paperback",
+      "covers": [12518966],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL36625321M",
+      "identifiers": {},
+      "classifications": {},
+      "physical_dimensions": "17.7 x 11.2 x 1.5 centimeters",
+      "copyright_date": "1951",
+      "number_of_pages": 234,
+      "first_sentence": "HARI SELDON ... born in the 11,988th year of the Galactic Era: died 12,069.",
+      "isbn_10": ["0007270429"],
+      "isbn_13": ["9780007270422"],
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2022-01-03T11:34:40.389431"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-02-23T20:32:14.636207"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Foundation",
+      "publishers": ["HarperCollins"],
+      "publish_date": "1953",
+      "key": "/books/OL37016363M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "isbn_13": ["9780007270422"],
+      "covers": [12596838],
+      "latest_revision": 2,
+      "revision": 2,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2022-01-30T08:50:05.490916"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-01-30T08:55:05.268078"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "title": "Vakıf",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "publish_date": "Nov 03, 2004",
+      "source_records": ["amazon:9752730337"],
+      "publishers": ["Ithaki Yayinlari"],
+      "physical_format": "paperback",
+      "notes": "Source title: Vak?f (Vak?f, #1)",
+      "covers": [12305852],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL35599659M",
+      "identifiers": {},
+      "isbn_10": ["9752730337"],
+      "isbn_13": ["9789752730335"],
+      "classifications": {},
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2021-11-03T20:22:06.514958"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2021-12-19T15:17:21.037749"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "title": "Vakıf",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        },
+        {
+          "key": "/authors/OL9895271A"
+        }
+      ],
+      "publish_date": "Oct 29, 2017",
+      "source_records": ["amazon:6053757373"],
+      "number_of_pages": 304,
+      "publishers": ["İthaki Yayınları"],
+      "isbn_10": ["6053757373"],
+      "isbn_13": ["9786053757375"],
+      "physical_format": "paperback",
+      "notes": {
+        "type": "/type/text",
+        "value": "Source title: Vakıf (Vakıf Serisi 1)"
+      },
+      "covers": [12227170],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL35384491M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2021-10-29T09:47:47.806871"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2021-12-19T15:17:21.037749"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "title": "Fundacja",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "publish_date": "Sep 14, 2001",
+      "source_records": ["amazon:8373010920"],
+      "number_of_pages": 204,
+      "publishers": ["Rebis"],
+      "isbn_10": ["8373010920"],
+      "isbn_13": ["9788373010925"],
+      "physical_format": "hardcover",
+      "full_title": "Fundacja",
+      "covers": [11953350],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL33328595M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2021-09-14T14:18:19.528594"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2021-12-19T15:17:21.037749"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "title": "Fundacao",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "publish_date": "May 14, 2019",
+      "source_records": ["amazon:8576574837"],
+      "publishers": ["Editora"],
+      "isbn_10": ["8576574837"],
+      "isbn_13": ["9788576574835"],
+      "physical_format": "paperback",
+      "notes": {
+        "type": "/type/text",
+        "value": "Source title: Fundacao (Em Portugues do Brasil)"
+      },
+      "full_title": "Fundacao",
+      "covers": [11095595],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL32435352M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2021-05-15T19:24:56.170357"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2021-12-19T15:17:21.037749"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "isbn_13": ["9780008520038"],
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "lc_classifications": ["PS3551.S5"],
+      "publish_date": "2021",
+      "publishers": ["HarperCollins Publishers"],
+      "source_records": ["bwb:9780008520038"],
+      "subjects": ["American literature"],
+      "title": "Foundation",
+      "pagination": "240",
+      "full_title": "Foundation",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL34789193M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2021-10-08T02:05:10.517238"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2021-12-02T07:01:23.263836"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "title": "Foundation",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "publish_date": "Aug 31, 2021",
+      "source_records": ["amazon:0593497481", "bwb:9780593497487"],
+      "number_of_pages": 272,
+      "publishers": ["Del Rey"],
+      "isbn_10": ["0593497481"],
+      "isbn_13": ["9780593497487"],
+      "physical_format": "paperback",
+      "notes": {
+        "type": "/type/text",
+        "value": "Source title: Foundation (Apple Series Tie-in Edition)"
+      },
+      "full_title": "Foundation",
+      "covers": [12750589],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL32898094M",
+      "latest_revision": 6,
+      "revision": 6,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2021-07-29T18:16:16.479174"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-05-24T11:03:14.931144"
+      }
+    },
+    {
+      "type": {
+        "key": "/type/edition"
+      },
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "isbn_13": ["9780007381128"],
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "number_of_pages": 240,
+      "publish_date": "2018",
+      "publishers": ["HarperCollins Publishers"],
+      "source_records": ["bwb:9780007381128"],
+      "title": "Foundation",
+      "full_title": "Foundation",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "key": "/books/OL34489026M",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2021-10-05T05:40:34.706909"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2021-12-02T07:01:23.263836"
+      }
+    },
+    {
+      "publishers": ["Editora Aleph"],
+      "source_records": ["amazon:8576570661"],
+      "title": "Fundação",
+      "notes": "Source title: Fundação (Em Portuguese do Brasil)",
+      "covers": [10376604],
+      "physical_format": "paperback",
+      "full_title": "Fundação",
+      "publish_date": "Jan 01, 2009",
+      "key": "/books/OL29156909M",
+      "authors": [
+        {
+          "key": "/authors/OL2965820A"
+        }
+      ],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "isbn_10": ["8576570661"],
+      "isbn_13": ["9788576570660"],
+      "classifications": {},
+      "translated_from": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "contributors": [
+        {
+          "name": "Fábio Fernandes",
+          "role": "Translator"
+        }
+      ],
+      "languages": [
+        {
+          "key": "/languages/por"
+        }
+      ],
+      "translation_of": "Foundation",
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2020-08-22T17:20:08.765395"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2021-11-23T10:31:35.260916"
+      }
+    },
+    {
+      "publishers": ["Del Rey"],
+      "source_records": [
+        "amazon:0553382578",
+        "bwb:9780553382570",
+        "ia:foundation0000asim_n4y1",
+        "marc:marc_columbia/Columbia-extract-20221130-017.mrc:8793294:1567"
+      ],
+      "title": "Foundation",
+      "number_of_pages": 272,
+      "covers": [12991847],
+      "physical_format": "paperback",
+      "full_title": "Foundation",
+      "publish_date": "2018",
+      "key": "/books/OL28346544M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "isbn_10": ["0553382578"],
+      "isbn_13": ["9780553382570"],
+      "ocaid": "foundation0000asim_n4y1",
+      "classifications": {},
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "lccn": ["2003069137"],
+      "lc_classifications": ["PS3551.S5 F59 2004", "PS3501.S56 F6 2008"],
+      "oclc_numbers": ["53896777", "176950564"],
+      "latest_revision": 9,
+      "revision": 9,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2020-07-18T22:41:32.120318"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-12-24T03:58:06.918954"
+      }
+    },
+    {
+      "publishers": ["Voyager"],
+      "source_records": ["amazon:0007115873", "bwb:9780007115877"],
+      "title": "Foundation",
+      "notes": {
+        "type": "/type/text",
+        "value": "Source title: Foundation (Voyager Classics)"
+      },
+      "number_of_pages": 240,
+      "isbn_13": ["9780007115877"],
+      "covers": [10370584],
+      "physical_format": "paperback",
+      "full_title": "Foundation",
+      "isbn_10": ["0007115873"],
+      "publish_date": "Jun 18, 2001",
+      "key": "/books/OL28991154M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "latest_revision": 4,
+      "revision": 4,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2020-08-20T07:57:36.801361"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2022-12-17T03:32:15.047190"
+      }
+    },
+    {
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "title": "Cronache della galassia",
+      "publishers": ["Mondadori"],
+      "publish_date": "1995",
+      "key": "/books/OL31891817M",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "covers": [10578671],
+      "isbn_13": ["9788804395942"],
+      "classifications": {},
+      "physical_format": "Paperback",
+      "translated_from": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "translation_of": "Foundation",
+      "languages": [
+        {
+          "key": "/languages/ita"
+        }
+      ],
+      "number_of_pages": 208,
+      "latest_revision": 3,
+      "revision": 3,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2021-01-24T15:26:33.228514"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2021-01-24T15:27:09.638599"
+      }
+    },
+    {
+      "publishers": ["DENOEL"],
+      "source_records": ["amazon:2207249115"],
+      "title": "Foundation",
+      "notes": "Source title: FONDATION (FONDATION VOL.1) (PRESENCE FUTUR)",
+      "number_of_pages": 256,
+      "covers": [9359149],
+      "physical_format": "paperback",
+      "full_title": "FONDATION",
+      "publish_date": "Feb 18, 2000",
+      "key": "/books/OL27970697M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {},
+      "classifications": {},
+      "isbn_10": ["2207249115"],
+      "isbn_13": ["9782207249116"],
+      "languages": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "latest_revision": 5,
+      "revision": 5,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2020-04-28T20:24:30.629503"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-02-17T15:42:45.393594"
+      }
+    },
+    {
+      "other_titles": ["Foundation. German."],
+      "publishers": ["W. Heyne"],
+      "number_of_pages": 174,
+      "subtitle": "Science Fiction-Roman",
+      "series": ["Heyne-Taschenbuch, 06/3080"],
+      "covers": [-1],
+      "local_id": ["urn:sfpl:31223013541264"],
+      "key": "/books/OL22899293M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "publish_places": ["München"],
+      "languages": [
+        {
+          "key": "/languages/ger"
+        }
+      ],
+      "pagination": "174 p. ;",
+      "source_records": [
+        "marc:SanFranPL01/SanFranPL01.out:26301760:1174",
+        "marc:marc_openlibraries_sanfranciscopubliclibrary/sfpl_chq_2018_12_24_run01.mrc:18602369:1402"
+      ],
+      "title": "Der Tausendjahresplan",
+      "work_titles": ["Foundation."],
+      "notes": "Translation of: Foundation.",
+      "identifiers": {
+        "goodreads": ["3129794"],
+        "librarything": ["3116747"]
+      },
+      "edition_name": "14. Auflage",
+      "publish_date": "1984",
+      "publish_country": "gw ",
+      "by_statement": "Isaac Asimov ; Deutsche Übersetzung von Wulf H. Bergner.",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "classifications": {},
+      "contributors": [
+        {
+          "role": "Translator",
+          "name": "Wulf H. Bergner"
+        }
+      ],
+      "isbn_10": ["3453300300"],
+      "translation_of": "Foundation",
+      "translated_from": [
+        {
+          "key": "/languages/eng"
+        }
+      ],
+      "latest_revision": 18,
+      "revision": 18,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2009-02-11T14:03:35.397897"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2024-02-17T15:43:56.269316"
+      }
+    },
+    {
+      "publishers": ["MDS Books-Mediasat"],
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2020-08-22T03:54:32.281404"
+      },
+      "title": "Fundación",
+      "created": {
+        "type": "/type/datetime",
+        "value": "2015-08-05T08:20:49.230911"
+      },
+      "covers": [7359797],
+      "isbn_10": ["8496075443"],
+      "publish_date": "2002",
+      "key": "/books/OL25759147M",
+      "latest_revision": 4,
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "revision": 4
+    },
+    {
+      "publishers": ["Random House Mondadori, S.A."],
+      "number_of_pages": 315,
+      "description": {
+        "type": "/type/text",
+        "value": "El hombre se ha dispersado por los planetas de la galaxia. La capital del Imperio es Trántor, centro de todas las intrigas y símbolo de la corrupción imperial. Un psicohistoriador, Hari Seldon, prevé, gracias a su ciencia fundada en el estudio matemático de los hechos históricos, el derrumbamiento del Imperio y el retorno a la barbarie por varios milenios. Seldon decide crear dos Fundaciones, situadas en cada extremo de la galaxia, a fin de reducir este periodo de barbarie a mil años. Éste es el primer título de la tetralogía de las fundaciones, una de las más importantes dentro del género de la ciencia ficción."
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2020-03-20T16:55:00.269722"
+      },
+      "title": "Fundación",
+      "type": {
+        "key": "/type/edition"
+      },
+      "identifiers": {
+        "depósito_legal": ["B394822002"]
+      },
+      "covers": [7437972],
+      "created": {
+        "type": "/type/datetime",
+        "value": "2016-08-09T10:24:25.215527"
+      },
+      "languages": [
+        {
+          "key": "/languages/spa"
+        }
+      ],
+      "isbn_10": ["8496075443"],
+      "publish_date": "2002",
+      "key": "/books/OL25938033M",
+      "latest_revision": 4,
+      "publish_places": ["Barcelona, España"],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "physical_format": "Hardcover",
+      "revision": 4
+    },
+    {
+      "publishers": ["Bruguera Libro Amigo"],
+      "identifiers": {
+        "librarything": ["3116747"],
+        "goodreads": ["2767978"]
+      },
+      "weight": "5.4 ounces",
+      "covers": [10132771],
+      "physical_format": "Mass Market Paperback",
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2020-06-05T01:24:40.651421"
+      },
+      "latest_revision": 8,
+      "key": "/books/OL13187915M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "contributions": ["Pilar Giralt Gorina (Translator)"],
+      "subjects": ["Science Fiction & Fantasy - Science Fiction"],
+      "source_records": ["amazon:840204719X"],
+      "title": "Fundacion",
+      "notes": {
+        "type": "/type/text",
+        "value": "Ciencia Ficcion, 1502"
+      },
+      "number_of_pages": 254,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2008-04-30T20:50:18.033121"
+      },
+      "languages": [
+        {
+          "key": "/languages/spa"
+        }
+      ],
+      "isbn_10": ["840204719X"],
+      "publish_date": "1980",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "revision": 8
+    },
+    {
+      "publishers": ["Debols!llo"],
+      "languages": [
+        {
+          "key": "/languages/spa"
+        }
+      ],
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2020-03-18T18:36:51.861496"
+      },
+      "title": "Fundacion",
+      "notes": {
+        "type": "/type/text",
+        "value": "Debolsillo"
+      },
+      "identifiers": {
+        "librarything": ["3116747"]
+      },
+      "isbn_13": ["9788484500513"],
+      "created": {
+        "type": "/type/datetime",
+        "value": "2008-04-30T09:38:13.731961"
+      },
+      "physical_format": "Paperback",
+      "isbn_10": ["8484500519"],
+      "publish_date": "August 2001",
+      "key": "/books/OL9656229M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "latest_revision": 5,
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "subjects": [
+        "Science Fiction - General",
+        "Science Fiction - High Tech",
+        "Fiction - Science Fiction"
+      ],
+      "revision": 5
+    },
+    {
+      "publishers": ["Debolsillo"],
+      "number_of_pages": 260,
+      "weight": "6.4 ounces",
+      "covers": [1055895],
+      "physical_format": "Paperback",
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2020-03-18T18:36:51.861496"
+      },
+      "latest_revision": 8,
+      "key": "/books/OL9200410M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "contributions": ["Pilar Giralt (Translator)"],
+      "subjects": ["Science Fiction - General", "Fiction - Science Fiction"],
+      "isbn_13": ["9789875661127"],
+      "title": "Fundacion",
+      "notes": {
+        "type": "/type/text",
+        "value": "Best Seller (Debolsillo"
+      },
+      "identifiers": {
+        "goodreads": ["53690"],
+        "librarything": ["3116747"]
+      },
+      "created": {
+        "type": "/type/datetime",
+        "value": "2008-04-30T09:38:13.731961"
+      },
+      "languages": [
+        {
+          "key": "/languages/spa"
+        }
+      ],
+      "isbn_10": ["9875661120"],
+      "publish_date": "December 2005",
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "physical_dimensions": "7.3 x 4.9 x 0.5 inches",
+      "revision": 8
+    },
+    {
+      "publishers": ["Plaza & Janes S.A.,Spain", "Bruguera, S.A."],
+      "languages": [
+        {
+          "key": "/languages/spa"
+        }
+      ],
+      "title": "Fundacion",
+      "identifiers": {
+        "librarything": ["3116747"]
+      },
+      "isbn_13": ["9788401496516"],
+      "physical_format": "Paperback",
+      "isbn_10": ["8401496519"],
+      "publish_date": "June 1984",
+      "key": "/books/OL13187446M",
+      "authors": [
+        {
+          "key": "/authors/OL34221A"
+        }
+      ],
+      "works": [
+        {
+          "key": "/works/OL46125W"
+        }
+      ],
+      "type": {
+        "key": "/type/edition"
+      },
+      "subjects": [
+        "Fantasy",
+        "Reading materials",
+        "Science fiction",
+        "Spanish language"
+      ],
+      "covers": [14199768],
+      "source_records": ["amazon:8401496519"],
+      "latest_revision": 7,
+      "revision": 7,
+      "created": {
+        "type": "/type/datetime",
+        "value": "2008-04-30T20:50:18.033121"
+      },
+      "last_modified": {
+        "type": "/type/datetime",
+        "value": "2023-04-19T22:45:15.463218"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.buttonSm {
+  font-size: 12px;
+  padding: 6px 12px;
+}
+
+.buttonMd {
+  font-size: 16px;
+  padding: 8px 16px;
+}
+
+.buttonLg {
+  font-size: 22px;
+  padding: 12px 20px;
+}
+
+.buttonPrimary {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.buttonPrimary:hover {
+  background-color: #0056b3;
+}
+
+.buttonSecondary {
+  background-color: #6c757d;
+  color: #fff;
+}
+
+.buttonDanger {
+  background-color: #dc3545;
+  color: #fff;
+}
